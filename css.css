@@ -254,6 +254,7 @@ h1,h2,h3,p {
 .terminal-wrap {
   position: relative;
   padding: 28px 2px 36px 0;
+  overflow-x: clip;
 }
 .terminal {
   position: relative;
