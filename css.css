@@ -220,6 +220,19 @@ h1,h2,h3,p {
 .button-primary:hover {
   background: #c8ff86;
 }
+.button-linkedin {
+  border: 1px solid #3a493d;
+  background: rgba(16,23,20,.75);
+  color: #dbe5dc;
+}
+.button-linkedin:hover {
+  border-color: var(--accent);
+  background: #101714;
+  color: var(--accent);
+}
+.button-linkedin span {
+  color: var(--accent);
+}
 .text-link {
   font-size: 12px;
   color: #ced6d0;
@@ -676,6 +689,42 @@ h1,h2,h3,p {
   display: flex;
   flex-direction: column;
 }
+.project-upcoming {
+  grid-column: 1/-1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px 24px;
+}
+.project-upcoming .project-type {
+  grid-column: 1/-1;
+}
+.upcoming-project-body h3 {
+  margin: 0 0 7px;
+}
+.upcoming-project-body p {
+  max-width: 650px;
+  margin: 0;
+}
+.upcoming-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #303a33;
+  padding: 8px 11px;
+  white-space: nowrap;
+  color: #d5ded7;
+  font-size: 10px;
+  transition: border-color .2s,color .2s;
+}
+.upcoming-project-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.upcoming-project-link span {
+  color: var(--accent);
+}
 .mini-visual {
   height: 105px;
   border: 1px solid #29352c;
@@ -885,6 +934,11 @@ h1,h2,h3,p {
   font-size: 11px;
   margin-bottom: 19px;
 }
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
 .contact-aside {
   padding: 10px 0 0 20px;
   border-left: 1px solid var(--border);
@@ -925,6 +979,10 @@ h1,h2,h3,p {
   font-size: 19px;
 }
 .footer .brand-name {
+  font-size: 9px;
+}
+.footer-linkedin {
+  padding: 7px 10px;
   font-size: 9px;
 }
 .reveal {
@@ -1203,6 +1261,16 @@ h1,h2,h3,p {
     min-height: auto;
     padding: 15px;
   }
+  .project-upcoming {
+    display: block;
+  }
+  .project-upcoming .project-type {
+    display: block;
+    margin-bottom: 9px;
+  }
+  .upcoming-project-link {
+    margin-top: 13px;
+  }
   .mini-visual {
     height: 94px;
     margin-bottom: 14px;
@@ -1276,7 +1344,7 @@ h1,h2,h3,p {
   .footer>span {
     font-size: 6px;
   }
-  .footer>span:nth-child(2) {
+  .footer>span:first-of-type {
     display: none;
   }
 }
